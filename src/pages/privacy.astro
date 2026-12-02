@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Privacy — MyOgre"
+  description="What Ogre sign-in and the Ogre apps keep about you, and what they don't."
+>
+  <article class="privacy">
+    <header>
+      <span class="stamp-pill">Privacy</span>
+      <h1>WHAT OGRE KEEPS</h1>
+      <p class="lede">
+        MyOgre, Beastic and the other Ogre apps sign you in through Ogrebrain, a server
+        Robin runs for himself, family and friends. This page says what that sign-in
+        collects and what happens to it. Last updated 2 December 2026.
+      </p>
+    </header>
+
+    <section>
+      <h2>Signing in</h2>
+      <p>
+        You sign in with Apple or Google. Ogre never sees or stores a password, and never
+        asks for your email address or phone number.
+      </p>
+      <ul>
+        <li>
+          <strong>Google</strong> shares your Google account ID, your name and your
+          profile picture. Ogre keeps the account ID, which is how it recognises you
+          next time. Your name is only used to fill in the name box when you sign up,
+          and you can change it there. The picture is not used or kept.
+        </li>
+        <li>
+          <strong>Apple</strong> shares your Apple account ID, and in the apps, the first
+          time only, your name. Ogre keeps the account ID; the name is used the same way
+          as Google's.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Your account</h2>
+      <p>Ogrebrain keeps, for each person:</p>
+      <ul>
+        <li>the name you chose, which you can change at any time;</li>
+        <li>which sign-in methods are linked (their account IDs, not your credentials);</li>
+        <li>which app you signed up in, how (Apple or Google) and when;</li>
+        <li>what you send through the apps, such as messages to your Ogre, so it can answer and remember.</li>
+      </ul>
+      <p>
+        To write replies, Ogrebrain may send your messages to the AI service it uses. Nothing
+        else about you is passed on.
+      </p>
+    </section>
+
+    <section>
+      <h2>What Ogre doesn't do</h2>
+      <ul>
+        <li>No advertising, no tracking cookies, no analytics.</li>
+        <li>Your information is never sold or shared for marketing.</li>
+        <li>
+          The only cookies are the ones that keep you signed in on Ogre's own pages. Session
+          and sign-in codes are stored scrambled (as hashes), not in the clear.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Removing your account</h2>
+      <p>
+        Ask Robin, or whoever invited you, to delete your account. Deleting it removes your
+        account and what Ogrebrain keeps for it. You can also unlink a sign-in method from your
+        account page, as long as one remains. To stop Google or Apple sharing your sign-in with
+        Ogre, remove Ogre from the connected apps in your Google or Apple account settings.
+      </p>
+    </section>
+
+    <section>
+      <h2>This website</h2>
+      <p>
+        myog.re sets no cookies. If you leave your email address in the follow form, it is
+        emailed to Robin (through the Resend email service) and used only to tell you about
+        Ogre news.
+      </p>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .privacy {
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: 0.04em;
+    margin: 0.75rem 0 1rem;
+    color: var(--text-main);
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    margin: 0 0 0.5rem;
+    color: var(--text-main);
+  }
+
+  p,
+  li {
+    font-family: var(--font-mono);
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: var(--text-main);
+  }
+
+  .lede {
+    font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+    opacity: 0.92;
+    margin: 0;
+  }
+
+  p {
+    margin: 0 0 0.75rem;
+  }
+
+  ul {
+    margin: 0 0 0.75rem;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+</style>
