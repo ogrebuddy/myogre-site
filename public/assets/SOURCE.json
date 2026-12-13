@@ -1,13 +1,13 @@
 {
   "source_repo": "ogrebuddy",
-  "source_commit": "cbb24072d0f935e56170dfaf27bbe0ddf96a24a0",
-  "synced_at": "2026-10-08T17:36:40.912948Z",
+  "source_commit": "800c6b2976816fbe61ee2231e55616be8a91268b",
+  "synced_at": "2026-12-13T03:05:30.439185Z",
   "files": {
     "ogre-animator.js": {
       "sha256": "f369628ca18640cae7d463bcf9774a74d37de077b0db3b05cd0dfd808ca82bcf"
     },
     "ogre-anim-spec.json": {
-      "sha256": "99713d980dd652355285b9756663ad9b5802c11e68435266e41692eea5dd2c2e"
+      "sha256": "d52dfc29d013d19fb19bcae72bb38c27e94a087c955af46f2dcd1d35d1212480"
     },
     "full-ogre.svg": {
       "sha256": "99f97b326a37fae9603a46391b09b2d6601f402265d865a3e194451c8f4f1747"

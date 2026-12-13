@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "specVersion": "0.8.0",
+    "specVersion": "0.9.0",
     "generator": "batch1-transcription",
     "reference": { "width": 469.83, "height": 474.51, "units": "svg-user-units" },
     "blendMs": 150,
@@ -397,18 +397,21 @@
       "meta": { "apps": ["buddy", "bite"], "usedBy": ["IDLE"], "tags": ["face"], "status": "keep", "note": "eyes droop only 5px -> amplify-or-kill in v1" }
     },
     "face-thinking": {
-      "duration": 3500,
+      "duration": 2800,
       "mood": "thinking",
+      "mouthViseme": "X",
+      "eyeTracking": false,
       "loop": true,
       "tracks": [
-        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 0, "y": 0 }, { "t": 0.5, "x": 5, "y": -5 }, { "t": 1, "x": 0, "y": 0 } ] },
-        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 0, "y": 0 }, { "t": 0.5, "x": 5, "y": -5 }, { "t": 1, "x": 0, "y": 0 } ] },
-        { "part": "R-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 0, "y": 0 }, { "t": 0.5, "x": 5, "y": -5 }, { "t": 1, "x": 0, "y": 0 } ] },
-        { "part": "R-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 0, "y": 0 }, { "t": 0.5, "x": 5, "y": -5 }, { "t": 1, "x": 0, "y": 0 } ] },
-        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 0 }, { "t": 0.5, "y": -10 }, { "t": 1, "y": 0 } ] },
-        { "part": "R-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 0 }, { "t": 0.5, "y": -3 }, { "t": 1, "y": 0 } ] }
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 6, "y": -6, "scaleY": 0.92 }, { "t": 0.5, "x": -6, "y": -5, "scaleY": 0.78 }, { "t": 1, "x": 6, "y": -6, "scaleY": 0.92 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 10, "y": -10, "scaleY": 0.92 }, { "t": 0.5, "x": -9, "y": -8, "scaleY": 0.82 }, { "t": 1, "x": 10, "y": -10, "scaleY": 0.92 } ] },
+        { "part": "R-eye-whites", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 6, "y": -5, "scaleY": 0.76 }, { "t": 0.5, "x": -6, "y": -6, "scaleY": 0.92 }, { "t": 1, "x": 6, "y": -5, "scaleY": 0.76 } ] },
+        { "part": "R-pupil", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 10, "y": -9, "scaleY": 0.8 }, { "t": 0.5, "x": -9, "y": -9, "scaleY": 0.92 }, { "t": 1, "x": 10, "y": -9, "scaleY": 0.8 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -15, "rotate": -9 }, { "t": 0.5, "y": 6, "rotate": 9 }, { "t": 1, "y": -15, "rotate": -9 } ] },
+        { "part": "R-brow", "delay": 70, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 6, "rotate": 9 }, { "t": 0.5, "y": -15, "rotate": -9 }, { "t": 1, "y": 6, "rotate": 9 } ] },
+        { "part": "nose", "delay": 90, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 3, "y": -5, "rotate": -4 }, { "t": 0.5, "x": -3, "y": -5, "rotate": 4 }, { "t": 1, "x": 3, "y": -5, "rotate": -4 } ] }
       ],
-      "meta": { "apps": ["buddy", "bite"], "usedBy": ["IDLE"], "tags": ["face"], "status": "keep", "note": "eyes drift up-right; asymmetric brows" }
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": ["IDLE"], "tags": ["face"], "status": "keep", "note": "Lively pondering beat: eyes lift up-right under asymmetric arched/tilted brows with a slight squint, then shift to a second-thought glance up-left." }
     },
     "face-confused": {
       "duration": 3000,
@@ -791,6 +794,125 @@
         { "part": "nose", "delay": 120, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -2 }, { "t": 0.3, "x": -2 }, { "t": 0.5, "x": 2 }, { "t": 0.8, "x": 2 }, { "t": 1, "x": -2 } ] }
       ],
       "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Both eyes narrowed to slots with the pupils sweeping slowly left, hold, right, hold; left brow pressed low, right brow cocked up." }
+    },
+    "face-searching": {
+      "duration": 2000,
+      "mood": "searching",
+      "mouthViseme": "X",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -6, "y": -1, "scaleY": 0.6 }, { "t": 0.4, "x": 6, "y": -1, "scaleY": 0.6 }, { "t": 0.75, "x": 0, "y": -3, "scaleY": 0.72 }, { "t": 1, "x": -6, "y": -1, "scaleY": 0.6 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -12, "y": -2, "scaleY": 0.76 }, { "t": 0.4, "x": 12, "y": -2, "scaleY": 0.76 }, { "t": 0.75, "x": 0, "y": -5, "scaleY": 0.84 }, { "t": 1, "x": -12, "y": -2, "scaleY": 0.76 } ] },
+        { "part": "R-eye-whites", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -6, "y": -1, "scaleY": 0.6 }, { "t": 0.4, "x": 6, "y": -1, "scaleY": 0.6 }, { "t": 0.75, "x": 0, "y": -3, "scaleY": 0.72 }, { "t": 1, "x": -6, "y": -1, "scaleY": 0.6 } ] },
+        { "part": "R-pupil", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -12, "y": -2, "scaleY": 0.76 }, { "t": 0.4, "x": 12, "y": -2, "scaleY": 0.76 }, { "t": 0.75, "x": 0, "y": -5, "scaleY": 0.84 }, { "t": 1, "x": -12, "y": -2, "scaleY": 0.76 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 7, "rotate": 6 }, { "t": 0.4, "y": 7, "rotate": 6 }, { "t": 0.75, "y": -5, "rotate": -3 }, { "t": 1, "y": 7, "rotate": 6 } ] },
+        { "part": "R-brow", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 7, "rotate": -6 }, { "t": 0.4, "y": 7, "rotate": -6 }, { "t": 0.75, "y": -5, "rotate": 3 }, { "t": 1, "y": 7, "rotate": -6 } ] },
+        { "part": "nose", "delay": 80, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -3, "y": -1 }, { "t": 0.4, "x": 3, "y": -1 }, { "t": 0.75, "x": 0, "y": -3 }, { "t": 1, "x": -3, "y": -1 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Scanning/looking it up: focused narrowed eyes darting briskly left, right, then a quick upward check under knit brows." }
+    },
+    "face-checking": {
+      "duration": 1400,
+      "mood": "checking",
+      "mouthViseme": "F",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -4, "y": 5, "scaleY": 0.56 }, { "t": 0.5, "x": 4, "y": 5, "scaleY": 0.52 }, { "t": 1, "x": -4, "y": 5, "scaleY": 0.56 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -9, "y": 8, "scaleY": 0.72 }, { "t": 0.5, "x": 9, "y": 8, "scaleY": 0.7 }, { "t": 1, "x": -9, "y": 8, "scaleY": 0.72 } ] },
+        { "part": "R-eye-whites", "delay": 50, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -4, "y": 5, "scaleY": 0.56 }, { "t": 0.5, "x": 4, "y": 5, "scaleY": 0.52 }, { "t": 1, "x": -4, "y": 5, "scaleY": 0.56 } ] },
+        { "part": "R-pupil", "delay": 50, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -9, "y": 8, "scaleY": 0.72 }, { "t": 0.5, "x": 9, "y": 8, "scaleY": 0.7 }, { "t": 1, "x": -9, "y": 8, "scaleY": 0.72 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 3, "y": 9, "rotate": 7 }, { "t": 0.5, "x": 4, "y": 11, "rotate": 9 }, { "t": 1, "x": 3, "y": 9, "rotate": 7 } ] },
+        { "part": "R-brow", "delay": 50, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -3, "y": 9, "rotate": -7 }, { "t": 0.5, "x": -4, "y": 11, "rotate": -9 }, { "t": 1, "x": -3, "y": 9, "rotate": -7 } ] },
+        { "part": "nose", "delay": 70, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 3, "scaleY": 0.92 }, { "t": 0.5, "y": 5, "scaleY": 0.88 }, { "t": 1, "y": 3, "scaleY": 0.92 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Peering closely at a list or schedule: downward squint sweeping left to right under furrowed brows." }
+    },
+    "face-stumped": {
+      "duration": 2600,
+      "mood": "stumped",
+      "mouthViseme": "F",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -5, "y": -6, "scaleX": 1.16, "scaleY": 1.2 }, { "t": 0.5, "x": 4, "y": 3, "scaleX": 1.06, "scaleY": 1.08 }, { "t": 1, "x": -5, "y": -6, "scaleX": 1.16, "scaleY": 1.2 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -10, "y": -10, "scaleX": 0.88, "scaleY": 0.88 }, { "t": 0.5, "x": 8, "y": 6, "scaleX": 0.95, "scaleY": 0.95 }, { "t": 1, "x": -10, "y": -10, "scaleX": 0.88, "scaleY": 0.88 } ] },
+        { "part": "R-eye-whites", "delay": 80, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 3, "y": 3, "scaleY": 0.34 }, { "t": 0.5, "x": 5, "y": 4, "scaleY": 0.56 }, { "t": 1, "x": 3, "y": 3, "scaleY": 0.34 } ] },
+        { "part": "R-pupil", "delay": 80, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 6, "y": 3, "scaleY": 0.52 }, { "t": 0.5, "x": 9, "y": 6, "scaleY": 0.72 }, { "t": 1, "x": 6, "y": 3, "scaleY": 0.52 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -20, "rotate": -12 }, { "t": 0.5, "y": -13, "rotate": -6 }, { "t": 1, "y": -20, "rotate": -12 } ] },
+        { "part": "R-brow", "delay": 80, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 14, "rotate": 13 }, { "t": 0.5, "y": 7, "rotate": 8 }, { "t": 1, "y": 14, "rotate": 13 } ] },
+        { "part": "nose", "delay": 100, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -4, "y": -6, "rotate": -9 }, { "t": 0.5, "x": 2, "y": -2, "rotate": 4 }, { "t": 1, "x": -4, "y": -6, "rotate": -9 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Goofy deep-think head-scratcher: left eye wide under a sky-high crooked brow, right eye squinted tight under a dropped brow, nose tilted askew." }
+    },
+    "face-goofy": {
+      "duration": 1800,
+      "mood": "goofy",
+      "mouthViseme": "D",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -4, "y": -3, "scaleX": 1.14, "scaleY": 1.14 }, { "t": 0.5, "x": 4, "y": 3, "scaleX": 0.94, "scaleY": 0.94 }, { "t": 1, "x": -4, "y": -3, "scaleX": 1.14, "scaleY": 1.14 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -11, "y": -8, "scaleX": 1.18, "scaleY": 1.18 }, { "t": 0.5, "x": 9, "y": 7, "scaleX": 0.84, "scaleY": 0.84 }, { "t": 1, "x": -11, "y": -8, "scaleX": 1.18, "scaleY": 1.18 } ] },
+        { "part": "R-eye-whites", "delay": 100, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 4, "y": 3, "scaleX": 0.94, "scaleY": 0.94 }, { "t": 0.5, "x": -4, "y": -3, "scaleX": 1.14, "scaleY": 1.14 }, { "t": 1, "x": 4, "y": 3, "scaleX": 0.94, "scaleY": 0.94 } ] },
+        { "part": "R-pupil", "delay": 100, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 11, "y": 7, "scaleX": 0.84, "scaleY": 0.84 }, { "t": 0.5, "x": -9, "y": -8, "scaleX": 1.18, "scaleY": 1.18 }, { "t": 1, "x": 11, "y": 7, "scaleX": 0.84, "scaleY": 0.84 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -16, "rotate": -12 }, { "t": 0.5, "y": 6, "rotate": 10 }, { "t": 1, "y": -16, "rotate": -12 } ] },
+        { "part": "R-brow", "delay": 140, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 6, "rotate": -10 }, { "t": 0.5, "y": -16, "rotate": 12 }, { "t": 1, "y": 6, "rotate": -10 } ] },
+        { "part": "nose", "delay": 80, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -5, "y": -3, "rotate": -9 }, { "t": 0.5, "x": 5, "y": -3, "rotate": 9 }, { "t": 1, "x": -5, "y": -3, "rotate": -9 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Wacky walleyed derp: pupils drift to opposite diagonals and swap mid-cycle, brows seesaw out of phase, nose wiggles side to side over a big open grin." }
+    },
+    "face-scheming": {
+      "duration": 2400,
+      "mood": "scheming",
+      "mouthViseme": "E",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -3, "y": 2, "scaleY": 0.44 }, { "t": 0.5, "x": 5, "y": 2, "scaleY": 0.38 }, { "t": 1, "x": -3, "y": 2, "scaleY": 0.44 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -8, "y": 1, "scaleY": 0.74 }, { "t": 0.5, "x": 10, "y": 1, "scaleY": 0.68 }, { "t": 1, "x": -8, "y": 1, "scaleY": 0.74 } ] },
+        { "part": "R-eye-whites", "delay": 70, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -3, "y": 2, "scaleY": 0.44 }, { "t": 0.5, "x": 5, "y": 2, "scaleY": 0.38 }, { "t": 1, "x": -3, "y": 2, "scaleY": 0.44 } ] },
+        { "part": "R-pupil", "delay": 70, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -8, "y": 1, "scaleY": 0.74 }, { "t": 0.5, "x": 10, "y": 1, "scaleY": 0.68 }, { "t": 1, "x": -8, "y": 1, "scaleY": 0.74 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 4, "y": 9, "rotate": 14 }, { "t": 0.5, "x": 5, "y": 7, "rotate": 17 }, { "t": 1, "x": 4, "y": 9, "rotate": 14 } ] },
+        { "part": "R-brow", "delay": 70, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -4, "y": 9, "rotate": -14 }, { "t": 0.5, "x": -5, "y": 7, "rotate": -17 }, { "t": 1, "x": -4, "y": 9, "rotate": -14 } ] },
+        { "part": "nose", "delay": 90, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -5, "scaleX": 1.08, "scaleY": 0.86 }, { "t": 0.5, "x": 3, "y": -7, "scaleX": 1.12, "scaleY": 0.82 }, { "t": 1, "y": -5, "scaleX": 1.08, "scaleY": 0.86 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Playful gremlin plotting: sly half-lidded eyes sliding sideways under steeply angled V-brows and a cheeky toothy grin." }
+    },
+    "face-shocked": {
+      "duration": 700,
+      "mood": "shocked",
+      "mouthViseme": "G",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "scaleX": 1.3, "scaleY": 1.34 }, { "t": 0.5, "scaleX": 1.36, "scaleY": 1.4 }, { "t": 1, "scaleX": 1.3, "scaleY": 1.34 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "x": -2, "y": 1, "scaleX": 0.52, "scaleY": 0.52 }, { "t": 0.5, "x": 2, "y": -2, "scaleX": 0.48, "scaleY": 0.48 }, { "t": 1, "x": -2, "y": 1, "scaleX": 0.52, "scaleY": 0.52 } ] },
+        { "part": "R-eye-whites", "delay": 40, "easing": "easeInOut", "keyframes": [ { "t": 0, "scaleX": 1.3, "scaleY": 1.34 }, { "t": 0.5, "scaleX": 1.36, "scaleY": 1.4 }, { "t": 1, "scaleX": 1.3, "scaleY": 1.34 } ] },
+        { "part": "R-pupil", "delay": 40, "easing": "easeInOut", "keyframes": [ { "t": 0, "x": 2, "y": 1, "scaleX": 0.52, "scaleY": 0.52 }, { "t": 0.5, "x": -2, "y": -2, "scaleX": 0.48, "scaleY": 0.48 }, { "t": 1, "x": 2, "y": 1, "scaleX": 0.52, "scaleY": 0.52 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -21, "rotate": -8 }, { "t": 0.5, "y": -24, "rotate": -10 }, { "t": 1, "y": -21, "rotate": -8 } ] },
+        { "part": "R-brow", "delay": 40, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -21, "rotate": 8 }, { "t": 0.5, "y": -24, "rotate": 10 }, { "t": 1, "y": -21, "rotate": 8 } ] },
+        { "part": "nose", "delay": 50, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -7 }, { "t": 0.5, "y": -10 }, { "t": 1, "y": -7 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Cartoon bug-eyed jaw-drop: huge bulging whites with tiny trembling pinprick pupils and brows pinned to the ceiling." }
+    },
+    "face-vibing": {
+      "duration": 800,
+      "mood": "vibing",
+      "mouthViseme": "E",
+      "eyeTracking": false,
+      "loop": true,
+      "tracks": [
+        { "part": "L-eye-whites", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 2, "rotate": 9, "scaleY": 0.28 }, { "t": 0.5, "y": -5, "rotate": 11, "scaleY": 0.22 }, { "t": 1, "y": 2, "rotate": 9, "scaleY": 0.28 } ] },
+        { "part": "L-pupil", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -1, "rotate": 9, "scaleY": 0.28 }, { "t": 0.5, "y": -8, "rotate": 11, "scaleY": 0.22 }, { "t": 1, "y": -1, "rotate": 9, "scaleY": 0.28 } ] },
+        { "part": "R-eye-whites", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 2, "rotate": -9, "scaleY": 0.28 }, { "t": 0.5, "y": -5, "rotate": -11, "scaleY": 0.22 }, { "t": 1, "y": 2, "rotate": -9, "scaleY": 0.28 } ] },
+        { "part": "R-pupil", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -1, "rotate": -9, "scaleY": 0.28 }, { "t": 0.5, "y": -8, "rotate": -11, "scaleY": 0.22 }, { "t": 1, "y": -1, "rotate": -9, "scaleY": 0.28 } ] },
+        { "part": "L-brow", "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -5, "rotate": -4 }, { "t": 0.5, "y": -14, "rotate": -7 }, { "t": 1, "y": -5, "rotate": -4 } ] },
+        { "part": "R-brow", "delay": 60, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": -5, "rotate": 4 }, { "t": 0.5, "y": -14, "rotate": 7 }, { "t": 1, "y": -5, "rotate": 4 } ] },
+        { "part": "nose", "delay": 90, "easing": "easeInOut", "keyframes": [ { "t": 0, "y": 2 }, { "t": 0.5, "y": -5 }, { "t": 1, "y": 2 } ] }
+      ],
+      "meta": { "apps": ["buddy", "bite", "brain", "chan"], "usedBy": [], "tags": ["face"], "status": "keep", "note": "Blissed-out groove: softly curved eyes and brows bobbing smoothly on a steady beat with the nose bouncing behind." }
     }
   },
   "pools": {
@@ -939,7 +1061,19 @@
         "face-laugh", "face-love", "face-proud", "face-shy", "face-sick",
         "face-yawn", "face-pleading", "face-relieved", "face-disgusted", "face-suspicious"
       ],
-      "clipMap": { "face-look": "face-shifty", "face-talk": "rest", "face-talk-end": "rest", "face-idle-grin": "rest" },
+      "clipMap": {
+        "face-look": "face-shifty",
+        "face-talk": "rest",
+        "face-talk-end": "rest",
+        "face-idle-grin": "rest",
+        "face-searching": "face-shifty",
+        "face-checking": "face-squint",
+        "face-stumped": "face-confused",
+        "face-goofy": "face-crossed",
+        "face-scheming": "face-mischief",
+        "face-shocked": "face-surprised",
+        "face-vibing": "face-excited"
+      },
       "bodies": "root", "blink": true, "extras": ["love"], "decorations": ["kawaii"]
     },
     "heisei-tama": {
@@ -992,6 +1126,13 @@
         "face-relieved":         { "face": "sleepy", "mouth": "smile" },
         "face-disgusted":        { "face": "blink",  "mouth": "frown" },
         "face-suspicious":       { "face": "wander", "mouth": "frown" },
+        "face-searching":        { "face": "wander", "mouth": "fang" },
+        "face-checking":         { "face": "wander", "mouth": "fang" },
+        "face-stumped":          { "face": "spin",   "mouth": "oh" },
+        "face-goofy":            { "face": "spin",   "mouth": "grin" },
+        "face-scheming":         { "face": "blink",  "mouth": "cat" },
+        "face-shocked":          { "face": "blink",  "mouth": "oh" },
+        "face-vibing":           { "face": "sleepy", "mouth": "grin" },
         "face-talk":             { "face": "blink",  "mouth": "talk" },
         "face-talk-end":         "rest"
       },
