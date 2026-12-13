@@ -1059,20 +1059,15 @@
         "face-angry", "face-grumpy", "face-pout", "face-unimpressed", "face-bored",
         "face-sleepy", "face-cry", "face-dizzy", "face-hypno", "face-dead-eyes",
         "face-laugh", "face-love", "face-proud", "face-shy", "face-sick",
-        "face-yawn", "face-pleading", "face-relieved", "face-disgusted", "face-suspicious"
+        "face-yawn", "face-pleading", "face-relieved", "face-disgusted", "face-suspicious",
+        "face-searching", "face-checking", "face-stumped", "face-goofy", "face-scheming",
+        "face-shocked", "face-vibing"
       ],
       "clipMap": {
         "face-look": "face-shifty",
         "face-talk": "rest",
         "face-talk-end": "rest",
-        "face-idle-grin": "rest",
-        "face-searching": "face-shifty",
-        "face-checking": "face-squint",
-        "face-stumped": "face-confused",
-        "face-goofy": "face-crossed",
-        "face-scheming": "face-mischief",
-        "face-shocked": "face-surprised",
-        "face-vibing": "face-excited"
+        "face-idle-grin": "rest"
       },
       "bodies": "root", "blink": true, "extras": ["love"], "decorations": ["kawaii"]
     },
